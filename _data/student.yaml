@@ -64,6 +64,22 @@ students:
     photo: "/images/team/patrick.jpg"
     alt_photo: 
 
+  - name: "Dan John Velasco"
+    category: "PhD"
+    location: "MBZUAI"
+    my_role: "Primary Advisor"
+    starting_year: "2026"
+    url: "https://danjohnvelasco.github.io/"
+    github: "https://github.com/danjohnvelasco"
+    photo: "/images/team/dan.jpg"
+
+  - name: "Peerawat Chomphooyod"
+    category: "PhD"
+    location: "MBZUAI"
+    my_role: "Primary Advisor"
+    starting_year: "2026"
+    url: "https://www.linkedin.com/in/peerawatchomp/"
+
   - name: "Qinrong Cui"
     category: "MSc"
     location: "MBZUAI"
@@ -95,37 +111,45 @@ students:
     alt_photo: 
 
   - name: "Erland Fuadi"
-    category: "MSc"
+    category: "Alumni"
+    role: "MSc"
     location: "MBZUAI"
     my_role: "Primary Advisor"
     starting_year: "2024"
+    finish_year: "2026"
     url: ""
     photo: "/images/team/erland.jpg"
     alt_photo: 
 
   - name: "Ahmed Attia"
-    category: "MSc"
+    category: "Alumni"
+    role: "MSc"
     location: "MBZUAI"
     my_role: "Primary Advisor"
     starting_year: "2024"
+    finish_year: "2026"
     url: ""
     photo: "/images/team/ahmeda.jpg"
     alt_photo: 
 
   - name: "Sama Hadhoud"
-    category: "MSc"
+    category: "Alumni"
+    role: "MSc"
     location: "MBZUAI"
     my_role: "Primary Advisor"
     starting_year: "2024"
+    finish_year: "2026"
     url: ""
     photo: "/images/team/sama.jpg"
     alt_photo: 
 
   - name: "Alaa Elsetohy"
-    category: "MSc"
+    category: "Alumni"
+    role: "MSc"
     location: "MBZUAI"
     my_role: "Primary Advisor"
     starting_year: "2024"
+    finish_year: "2026"
     url: ""
     photo: "/images/team/alaa.jpg"
     alt_photo: 
@@ -179,6 +203,13 @@ students:
     starting_year: "2026"
     url: "https://lilaspourpre.github.io/"
     photo: "/images/team/irina.png"
+
+  - name: "Alaa Elsetohy"
+    category: "Staff"
+    role: "Research Assistant"
+    location: "MBZUAI"
+    starting_year: "2026"
+    photo: "/images/team/alaa.jpg"
 
   - name: "Zayd Muhammad Kawakibi Zuhri"
     category: "Alumni"

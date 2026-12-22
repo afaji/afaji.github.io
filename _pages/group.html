@@ -232,6 +232,21 @@ redirect_from:
       {% include person_card.html person=pi %}
     </div>
   </div>
+
+  {% assign staff = site.data.student.students | where: "category", "Staff" %}
+  {% assign postdocs = staff | where: "role", "Postdoctoral Researcher" %}
+  {% if postdocs.size > 0 %}
+    <div class="mb-5">
+      <h3>Postdoctoral Researchers</h3>
+      <div class="row row-cols-3 row-cols-sm-3 row-cols-lg-4 row-cols-xl-5 g-4">
+        {% for person in postdocs %}
+          {% if person.exclude_from_team != true %}
+            {% include person_card.html person=person %}
+          {% endif %}
+        {% endfor %}
+      </div>
+    </div>
+  {% endif %}
   
   <!-- Graduate Students (PhD + MSc) -->
   {% assign phd_students = site.data.student.students | where: "category", "PhD" %}
@@ -258,12 +273,12 @@ redirect_from:
   {% endif %}
 
   <!-- Staff Section -->
-  {% assign staff = site.data.student.students | where: "category", "Staff" %}
-  {% if staff.size > 0 %}
+  {% assign other_staff = staff | where_exp: "person", "person.role != 'Postdoctoral Researcher'" %}
+  {% if other_staff.size > 0 %}
     <div class="mb-5">
       <h3>Staff</h3>
       <div class="row row-cols-3 row-cols-sm-3 row-cols-lg-4 row-cols-xl-5 g-4">
-        {% for person in staff %}
+        {% for person in other_staff %}
           {% if person.exclude_from_team != true %}
             {% include person_card.html person=person %}
           {% endif %}

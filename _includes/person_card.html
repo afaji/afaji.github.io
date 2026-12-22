@@ -44,9 +44,9 @@
     <div class="card-body d-flex flex-column text-start">
       <div class="flex-grow-1">
         <h6 class="card-title mb-1">
-          <a href="{{ person.url }}" target="_blank" class="text-decoration-none">
+          {% if person.url != blank %}<a href="{{ person.url }}" target="_blank" class="text-decoration-none">{% endif %}
             {{ person.name }}
-          </a>
+          {% if person.url != blank %}</a>{% endif %}
         </h6>
 
         <div class="card-text">
